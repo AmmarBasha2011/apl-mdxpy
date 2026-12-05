@@ -1,0 +1,20 @@
+{
+  "name": "mdxpy",
+  "package": "mdxpy",
+  "version": "1.0.0",
+  "title": "مكتبة mdxpy — مكتبة mdxpy للغة APL للغة APL",
+  "description": "مكتبة mdxpy للغة APL. كلمات عربية للغة APL تلف حزمة mdxpy.",
+  "entry": "mdxpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mdxpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mdxpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mdxpy"
+}
