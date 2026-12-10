@@ -3,7 +3,7 @@
  "package": "mdxpy",
  "version": "1.0.0",
  "title": "مكتبة mdxpy للغة APL",
- "description": "مكتبة mdxpy للغة APL. كلمات عربية للغة APL تلف حزمة mdxpy.",
+ "description": "كتابة استعلامات MDX لـ TM1 بأسماء عربية: مجموعات الهرميات وترتيبها.",
  "entry": "mdxpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
